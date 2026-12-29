@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "release": "Example app v1.2.0",
+  "artifacts": [
+    {
+      "name": "app-linux-x64.tar.gz",
+      "format": "tar",
+      "min_bytes": 1
+    },
+    {
+      "name": "app-linux-x64.deb",
+      "format": "apt",
+      "min_bytes": 1,
+      "expected_metadata": {
+        "name": "app",
+        "version": "1.2.0",
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "required_files": [
+        "usr/bin/app"
+      ],
+      "forbidden_files": [
+        "usr/bin/app.debug"
+      ]
+    },
+    {
+      "name": "app-windows-x64.zip",
+      "format": "zip",
+      "min_bytes": 1,
+      "required_files": [
+        "app.exe",
+        "LICENSE"
+      ],
+      "forbidden_files": [
+        "debug.pdb"
+      ]
+    }
+  ],
+  "optional_artifacts": [
+    {
+      "name": "app-linux-arm64.tar.gz",
+      "format": "tar"
+    },
+    {
+      "name": "app-linux-arm64.deb",
+      "format": "deb"
+    },
+    {
+      "name": "app-linux-x64.snap",
+      "format": "snap"
+    },
+    {
+      "name": "app-linux-x64.rpm",
+      "format": "rpm"
+    },
+    {
+      "name": "app-android-arm64.apk",
+      "format": "android-apk"
+    },
+    {
+      "name": "app-windows-arm64.msix",
+      "format": "appx"
+    },
+    {
+      "name": "app-macos-arm64.zip",
+      "format": "zip"
+    },
+    {
+      "name": "app-1.2.0-py3-none-any.whl",
+      "format": "wheel"
+    },
+    {
+      "name": "app-1.2.0.jar",
+      "format": "jar"
+    },
+    {
+      "name": "app-alpine-x64.apk",
+      "format": "alpine-apk",
+      "expected_metadata": {
+        "architecture": "x86_64",
+        "os": "linux"
+      }
+    },
+    {
+      "name": "app-windows-x64.msi",
+      "format": "msi",
+      "expected_metadata": {
+        "architecture": "x64",
+        "os": "windows"
+      }
+    },
+    {
+      "name": "app-linux-x64.AppImage",
+      "format": "appimage",
+      "expected_metadata": {
+        "architecture": "amd64",
+        "os": "linux"
+      }
+    },
+    {
+      "name": "app-macos-arm64.pkg",
+      "format": "pkg"
+    },
+    {
+      "name": "app-macos-arm64.dmg",
+      "format": "dmg"
+    }
+  ]
+}
